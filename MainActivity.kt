@@ -116,7 +116,7 @@ fun ScreenB(navController: NavController) {
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
-            "Treino de Superiores 💪",
+            "Treino de Superiores:",
             fontSize = 22.sp,
             color = MaterialTheme.colorScheme.onBackground
         )
